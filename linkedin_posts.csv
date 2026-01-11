@@ -1,0 +1,11 @@
+post_text,likes,comments,follower_count,post_type,date_time
+"Just finished my first ML project! Learned a lot.",120,15,1500,text,2026-01-10 09:00
+"3 things I wish I knew before starting college.",200,25,3000,image,2026-01-09 14:30
+"Why I failed my first internship and what I learned.",350,50,5000,text,2026-01-08 18:00
+"Top 5 Python tricks that boosted my productivity.",80,5,1000,text,2026-01-07 11:15
+"My honest thoughts on remote work vs office life.",500,60,7000,image,2026-01-06 20:00
+"Breaking down how AI is changing social media.",150,20,2500,text,2026-01-05 16:45
+"Tips for building a portfolio that gets recruiters' attention.",300,40,6000,carousel,2026-01-04 13:30
+"Why networking is more about giving than taking.",90,10,1200,text,2026-01-03 10:00
+"Lessons learned from launching my first startup.",400,55,8000,image,2026-01-02 19:00
+"How to stay motivated when working solo.",60,3,900,text,2026-01-01 08:45
